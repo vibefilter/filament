@@ -30,7 +30,7 @@ Scores are cached by the text's content, so the same statement on the same rows 
 
 ## Requirements
 
-- PHP 8.2+
+- PHP 8.3+
 - Laravel 12.36+ or 13
 - Filament 5.9+
 - An API key from [TypeSafe](https://typesafe.ai) or [OpenRouter](https://openrouter.ai)

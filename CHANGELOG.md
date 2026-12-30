@@ -2,6 +2,10 @@
 
 All notable changes to `vibefilter/filament` will be documented in this file.
 
+## Unreleased
+
+- Requires PHP 8.3 or newer. PHP 8.2 reaches end of life on December 31, 2026, and Filament's `openspout` dependency has no patched release for it.
+
 ## 0.3.0 - 2026-10-13
 
 **Upgrading:** publish and run the new migration, which adds a `last_used_at` column to `vibefilter_questions`:
